@@ -5,7 +5,7 @@ This document's purpose is to outline the guidelines and process for generation,
 ## Task Generation 
 
 ### Stage One
-Generate the initial idea for the task. Define the purpose of the document, and the general audience it is intended for.
+Generate initial task concept. Define the purpose of the document, and the general audience it is intended for.
 
 ### Stage Two
 Prepare a short brief on the document, containing the general message intended to be conveyed and the document parameters (length, style, audience, etc). This should also contain the medium in which the document is intended to be used (e.g. web, print, email).
