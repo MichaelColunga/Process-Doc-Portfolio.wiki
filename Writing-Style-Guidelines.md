@@ -22,10 +22,6 @@ For any questions regarding the Writing Style Guidelines for XXX XXXXX XXX, cont
 
 > ### Attribution  
 
-## Internal Document Tone
-
-## External Document Tone
-
 ## General Guide for Document Generation
 * Purpose Analysis
 * Audience Analysis
@@ -36,8 +32,6 @@ For any questions regarding the Writing Style Guidelines for XXX XXXXX XXX, cont
 >>2. Clarity
 >>3. Economy
 >>4. Readability
-
-
 
 ## Final Notes
 
@@ -119,8 +113,31 @@ Always use the capitalization and formatting that the company utilizes when poss
 * Any time you utilize information from an outside source rather than from personal knowledge or observation, it must be attributed. Attributions should always be followed by or preceded by a comma.   
 > Example: According to the New York Times, there were 15 people protesting the foreign dignitaries arrival. 
   
+# General Guide for Document Generation
+This guide will help any writer at xxx xxxxx xxx draft effective and compelling documents.
 
-# Internal Document Tone
+## Purpose Analysis
+* Identify your purposes for writing the document.  
+> What are the goals of this document? What information are you trying to convey? What is this document doing for the company?   
+* Determine the audience's purpose for reading the document.  
+> What does the audience gain from reading this document? What information are they trying to obtain?    
+
+## Audience Analysis
+* Determine what information the audience needs.  
+> Do not assume that what you need or want to know about the topic is what the audience needs from the document. With a defined purpose, you can determine the use case for this document, and write to that specific utilization.   
+* Determine the level of knowledge the audience has about the document topic.   
+* Determine if the audience requires proof and citations, or if you are an implied expert.  
+* Plan the presentation necessary for the defined audience.  
+
+* Purpose Analysis
+* Audience Analysis
+* Draft Generation
+* Revise and Organize
+* Edit for
+>>1. Coherence
+>>2. Clarity
+>>3. Economy
+>>4. Readability
 
 
 
