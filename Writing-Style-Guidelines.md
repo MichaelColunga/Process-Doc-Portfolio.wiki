@@ -30,10 +30,10 @@ For any questions regarding the Writing Style Guidelines for XXX XXXXX XXX, cont
 > ### Draft Generation   
 
 > ### Revise, Organize, Edit
->> Coherence
->> Clarity
->> Economy
->> Readability
+>> Coherence  
+>> Clarity  
+>> Economy   
+>> Readability  
 
 ## Final Notes
 
@@ -46,102 +46,102 @@ If there is an outlier situation that is not covered in this style guide, defaul
 
 # Spelling
 
-* If the spelling of a word is contested, we will default to the American English spelling. Reference the Merriam-Webster Dictionary for all other contested spellings. 
+### If the spelling of a word is contested, we will default to the American English spelling. Reference the Merriam-Webster Dictionary for all other contested spellings. 
 > American English versus English spelling Example: Color vs Colour
 
 ## Names and Titles
-* On first reference, use a person's full name, and any title that applies. Further references should utilize abbreviated titles and last name only. Always utilize the original or preferred spelling of a person's name. 
+### On first reference, use a person's full name, and any title that applies. Further references should utilize abbreviated titles and last name only. Always utilize the original or preferred spelling of a person's name. 
 > Example: President Joe Biden -> President Biden  
 > Example: Jon Wang -> Wang  
 > Example: Governor Gavin Newsom -> Gov. Newsom
 
 ## Web Words
-* Do not capitalize "website" unless it is beginning a sentence  
-* Do not capitalize or hyphenate "email"  
-* Capitalize "Twitter" but do not capitalize "tweet" when referring to the action of making a Twitter post.   
+### Do not capitalize "website" unless it is beginning a sentence  
+### Do not capitalize or hyphenate "email"  
+### Capitalize "Twitter" but do not capitalize "tweet" when referring to the action of making a Twitter post.   
 
 ## Company Names
-Always use the capitalization and formatting that the company utilizes when possible.  
+### Always use the capitalization and formatting that the company utilizes when possible.  
 > Example: Adobe Photoshop not adobe photoshop  
 > Example: eBay not Ebay
 
 
 # Punctuation
-* Utilize the Oxford comma when creating a list. 
+### Utilize the Oxford comma when creating a list. 
 > Example: We have apples, pears, and oranges available for visitors.   
 >> Indicates the presence of three fruits available for visitors  
    
 > Example: I was inspired to write this book by my uncle, an elephant and a sad clown.   
 >> Indicates that the inspiration for the book was my uncle, who is both an elephant and a sad clown
 
-* Do not use the ampersand (&) unless it is part of a proper name, or when referring to a couple who share the same last name.  
+### Do not use the ampersand (&) unless it is part of a proper name, or when referring to a couple who share the same last name.  
 > Example: AT&T  
 > Example: Mr. & Mrs. Smith
 
-* Do not capitalize the word following a colon (:) unless it is a proper noun, or starts a series of phrases that make up a list.   
+### Do not capitalize the word following a colon (:) unless it is a proper noun, or starts a series of phrases that make up a list.   
 > Example: There are four colors allowed for brand usage: jet black, bright white, steel gray, and midnight blue.   
 > Example: My favorite three presidents are: President Abraham Lincoln, President Barack Obama, and President Theodore Roosevelt.   
 > Example: Here's the plan: We enter the bank. We descend to the safe. We break in.   
 
-* Primary Headers (H1) also referred to as document titles should be capitalized excepting conjunctions and prepositions with less than four letters.   
+### Primary Headers (H1) also referred to as document titles should be capitalized excepting conjunctions and prepositions with less than four letters.   
 > Example: Writing Style Guidelines for Primary Company Utilization 
 
-* Subheads (H2, infrequently H3) should only capitalize the first word excepting proper nouns.   
+### Subheads (H2, infrequently H3) should only capitalize the first word excepting proper nouns.   
 > Example: Nutrition top tips from Kaiser Permanente 
 
 ## Abbreviations 
-* Common abbreviations (e.g. NASA, ASAP, PIN) can be utilized on the first use in a document. If the abbreviation is uncommon or rare, spell out the entire name on first reference, and abbreviate on subsequent references.  
+### Common abbreviations (e.g. NASA, ASAP, PIN) can be utilized on the first use in a document. If the abbreviation is uncommon or rare, spell out the entire name on first reference, and abbreviate on subsequent references.  
 > Example: In this document, we will frequently reference the Diagnostic and Statistical Manual of Mental Disorders, 5th Edition (DSM-5). The DSM-5 is the primary reference for diagnosis of all mental disorders. 
 
 ## Numbers
-* Write out numbers from zero to nine. Afterwards, utilize the Arabic numeral denotation.   
+### Write out numbers from zero to nine. Afterwards, utilize the Arabic numeral denotation.   
 > Example: There were 20 plates at the table, but only nine people showed up to eat.   
 
-* When starting a sentence, always spell out the number, even if it conflicts with the common rule.   
+### When starting a sentence, always spell out the number, even if it conflicts with the common rule.   
 > Example: Fourty-six people is not a large crowd for a concert.   
 
-* Always utilize the Arabic numeral when referencing a person's age. 
+### Always utilize the Arabic numeral when referencing a person's age. 
 
-* When referencing money, place the dollar sign in front of the Arabic numeral. When writing in non-U.S dollars, write the number followed by the currency used.   
+### When referencing money, place the dollar sign in front of the Arabic numeral. When writing in non-U.S dollars, write the number followed by the currency used.   
 > Example: The city municipal department budget was $3.5 million.   
 > Example: Parking meters in this area charge 50 cents per hour.   
 > Example: Prime Minister Boris Johnson allocated 40 million euros for foreign aid.   
 
-* Always write numbers out when referencing time, unless the time reference is noon or midnight.   
+### Always write numbers out when referencing time, unless the time reference is noon or midnight.   
 > Example: It is 9:00 p.m.  
 > Example: The lunch delivery should arrive at noon. 
 
 ## Attribution 
-* Any time you utilize information from an outside source rather than from personal knowledge or observation, it must be attributed. Attributions should always be followed by or preceded by a comma.   
+### Any time you utilize information from an outside source rather than from personal knowledge or observation, it must be attributed. Attributions should always be followed by or preceded by a comma.   
 > Example: According to the New York Times, there were 15 people protesting the foreign dignitaries' arrival. 
   
 # General Guide for Document Generation
 The purpose of this guide is to help writers at xxx xxxxx xxx draft effective and compelling documents.
 
 ## Purpose Analysis
-* Identify your purposes for writing the document.  
+### Identify your purposes for writing the document.  
 > What are the goals of this document? What information are you trying to convey? What is this document doing for the company?   
-* Determine the audience's purpose for reading the document.  
+### Determine the audience's purpose for reading the document.  
 > What does the audience gain from reading this document? What information are they trying to obtain?    
 
 ## Audience Analysis
-* Determine what information the audience needs.  
+### Determine what information the audience needs.  
 > Do not assume that what you need or want to know about the topic is what the audience needs from the document. With a defined purpose, you can determine the use case for this document, and write to that specific utilization.   
-* Determine the level of knowledge the audience has about the document topic.  
+### Determine the level of knowledge the audience has about the document topic.  
 > If the intention of the document is to provide information about complicated topics to Subject Matter Experts, the document can contain high levels of jargon with little to no description or explanation. If the same document topic is intended to be presented to people with little to no knowledge on the subject, jargon should be replaced with layman's terms, and much more detail will be needed in any descriptions or explanations.  
-* Determine if the audience requires proof and citations, or if you are an implied expert.  
+### Determine if the audience requires proof and citations, or if you are an implied expert.  
 > Do not assume that every single claim needs proof or citation. You are typically considered to be the expert on the topic you are writing about, especially in the case of internal documents. For certain types of external documents, providing proof or external citations can lend increased authority to your words, while providing further information to the audience if they desire it. Generally, the audience is assumed to believe the claims you are making.
-* Plan the presentation necessary for the defined audience.  
+### Plan the presentation necessary for the defined audience.  
 > If the document is to be presented to Subject Matter Experts, the document can be complicated, high level, and contain little to no explanation of complex terms and ideas. If the document is for people who have never heard of this topic, give detailed explanations, elaborate on complex topics, and keep the jargon to a minimum. Consider writing separate documents, with entirely different intentions, if the document is intended to be used for different audiences with different reasons for reading.   
 
 ## Draft Generation   
-* Write quickly, without editing.  
+### Write quickly, without editing.  
 > It is important that the ideas reach the page without losing the flow that the thoughts you have brings. If you are constantly going back, editing, revising, and reformatting, the document will be non-cohesive.   
-* Write the body first, then the conclusion, then the introduction.  
+### Write the body first, then the conclusion, then the introduction.  
 > While this may seem strange, you cannot introduce a topic without the topic previously existing, and you cannot conclude something that has not been written either. Drafting the body of the topic first will allow you to get your ideas on the page in their purest form, and will allow you to wrap up the ideas in the conclusion when they are still fresh. Finally, the topic can be introduced, as you now know the exact information you need to explain and lay the groundworks for introducing.   
 
 ## Revise, Organize, Edit  
-* Coherence  
+### Coherence  
 > It is important that your document has an internal coherence to the way it presents itself. A few simple ways to ensure this is achieved are:  
   
 >> Repeating key words.   
@@ -156,7 +156,7 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 >> Use lists, tables, and other visual devices.  
 >>> Using visual aids can take a confusing or dense topic and make it easier to understand. By presenting information in easier to understand mediums, you remove a further level of required technical understanding.   
 
-* Clarity   
+### Clarity   
 > It is easy to overlook the potential lack of clarity in your own document. You know exactly what you intended to write, and it is difficult to see other interpretations. A few ways to prevent this from becoming an issue are:   
 >> Use concrete and specific words.   
 >>> Your words should have clear meaning, without room for vague or possibly incorrect interpretations. Make sure that each word used specifies exactly what was intended. Actual measurements of time, specific action words, detailed adjectives are all examples of ways to keep your writing concrete in interpretation and specific in its scope.   
@@ -170,7 +170,7 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 >>> When utilizing pronouns, they are always assumed to reference the most recent noun used. If a pronoun is used, it should reference the most recently used noun, otherwise you are introducing confusion in the subject of the sentence. It is best to avoid any pronoun use when referring to a sentence with multiple subjects in it.   
 >>> Gendered phrasing should not be used unless the situation specifically calls for it. Using "he/she" or "her/him" instead of "them" or "they" not only is less inclusive, it can make the audience lose connection with your writing.   
 
-* Economy   
+### Economy   
 > Brevity is the essence of wit. Cutting the unnecessary words from your document will make it much easier to read, and improve the range of people who can understand and interpret it.   
 
 >> Cut empty verbs
@@ -185,7 +185,7 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 >> Cut implied phrases and vague modifiers   
 >>> "As you may be aware", "As you may know", and other similar phrases do not actually convey a meaning. They are left for the interpretation of the audience, and often will be interpreted in the worst possible way, regardless of your intentions. Avoid using them whenever possible.   
 
-* Readability   
+### Readability   
 > Complexity can be valuable in certain contexts. Even when presenting to high level experts and authorities on the topic, making the document easier to read is beneficial.   
 
 >> Remove run on sentences   
