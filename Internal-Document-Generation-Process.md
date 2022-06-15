@@ -65,4 +65,4 @@ Repeat prior stages as necessary until draft meets standards for publishing.
 Upon approval, Creative team will conduct a quality review check for any errors in the finalized document, and correct as needed. 
 
 ## Publishing
-Document is now ready for publishing in defined medium. 
+Document is now ready for publishing in specified medium. 
