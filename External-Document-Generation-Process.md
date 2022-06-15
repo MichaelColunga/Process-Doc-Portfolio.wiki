@@ -62,13 +62,13 @@ If errors are noted in any of the defined categories, document is to be sent to 
 Repeat prior stages as necessary until draft meets standards for publishing. 
 
 ## Draft Approval
-Upon approval, Creative team will conduct a quality review check for any errors in the finalized document, and correct as needed. 
+Upon approval, Creative team will conduct a quality review check for any errors in the finalized document, and correct as needed. The document is then be sent to the web team for next steps. 
 
 ## Web Staging
-The document will be passed to the web team with all relevant information for backend staging. Web team will place all copy in to replicate the original formatting as best as possible. 
+Upon receipt, the web team will stage the document on the specified medium (website, social media, etc). All copy is to be moved with an effort made to replicate the specified formatting as best as possible. 
 
 ## Web Format Quality Check
-Creative team will conduct a quality review check, focusing on ensuring the format of the document did not change or corrupt in the conversion to a web based format, and ensuring there was no errors introduced to the document in the transfer. 
+The Creative team will conduct a final quality review check, focusing on ensuring the format of the document did not change or corrupt in the conversion to a web based format, and ensuring there was no errors introduced to the document in the transfer (spelling, grammar, special characters, etc). 
  
 ## Publishing
 Document is now ready for publishing in defined medium. 
