@@ -135,7 +135,7 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 * Write quickly, without editing.  
 > It is important that the ideas reach the page without losing the flow that the thoughts you have brings. If you are constantly going back, editing, revising, and reformatting, the document will be non-cohesive.   
 * Write the body first, then the conclusion, then the introduction.  
-> While this may seem strange, you cannot introduce a topic without the topic existing, and you cannot conclude something that has not been written either. Drafting the body of the topic first will allow you to get your ideas on the page in their purest form, and will allow you to wrap up the ideas in the conclusion when they are still fresh. Finally, the topic can be introduced, as you now know the exact information you need to explain and lay the groundworks for introducing.   
+> While this may seem strange, you cannot introduce a topic without the topic previously existing, and you cannot conclude something that has not been written either. Drafting the body of the topic first will allow you to get your ideas on the page in their purest form, and will allow you to wrap up the ideas in the conclusion when they are still fresh. Finally, the topic can be introduced, as you now know the exact information you need to explain and lay the groundworks for introducing.   
 
 ## Revise, Organize, Edit  
 * Coherence  
