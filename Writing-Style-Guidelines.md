@@ -110,7 +110,7 @@ Always use the capitalization and formatting that the company utilizes when poss
 
 ## Attribution 
 * Any time you utilize information from an outside source rather than from personal knowledge or observation, it must be attributed. Attributions should always be followed by or preceded by a comma.   
-> Example: According to the New York Times, there were 15 people protesting the foreign dignitaries arrival. 
+> Example: According to the New York Times, there were 15 people protesting the foreign dignitaries' arrival. 
   
 # General Guide for Document Generation
 This guide will help any writer at xxx xxxxx xxx draft effective and compelling documents.
