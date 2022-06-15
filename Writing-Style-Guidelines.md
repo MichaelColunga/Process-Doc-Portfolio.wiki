@@ -129,7 +129,7 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 * Determine if the audience requires proof and citations, or if you are an implied expert.  
 > Do not assume that every single claim needs proof or citation. You are typically considered to be the expert on the topic you are writing about, especially in the case of internal documents. For certain types of external documents, providing proof or external citations can lend increased authority to your words, while providing further information to the audience if they desire it. Generally, the audience is assumed to believe the claims you are making.
 * Plan the presentation necessary for the defined audience.  
-> If the document is to be presented to Subject Matter Experts, the document can be complicated, high level, and contain little to no explanation of complex terms and ideas. If the document is for people who have never heard of this topic, give detailed explanation, elaborate on complex topics, and keep the jargon to a minimum. Consider writing separate documents, with entirely different intentions, if the document is intended to be used for different audiences with different reasons for reading.   
+> If the document is to be presented to Subject Matter Experts, the document can be complicated, high level, and contain little to no explanation of complex terms and ideas. If the document is for people who have never heard of this topic, give detailed explanations, elaborate on complex topics, and keep the jargon to a minimum. Consider writing separate documents, with entirely different intentions, if the document is intended to be used for different audiences with different reasons for reading.   
 
 ## Draft Generation   
 * Write quickly, without editing.  
