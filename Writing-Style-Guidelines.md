@@ -113,7 +113,7 @@ Always use the capitalization and formatting that the company utilizes when poss
 > Example: According to the New York Times, there were 15 people protesting the foreign dignitaries' arrival. 
   
 # General Guide for Document Generation
-This guide will help any writer at xxx xxxxx xxx draft effective and compelling documents.
+The purpose of this guide is to help writers at xxx xxxxx xxx draft effective and compelling documents.
 
 ## Purpose Analysis
 * Identify your purposes for writing the document.  
