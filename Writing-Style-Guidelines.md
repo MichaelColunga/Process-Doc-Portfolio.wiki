@@ -7,20 +7,20 @@ For any questions regarding the Writing Style Guidelines for XXX XXXXX XXX, cont
 ## Style Guideline Purpose 
 
 ## Editorial Style Guide
-> Spelling
+> ### Spelling
 >> Names and Titles  
 >> Web Words  
 >> Company Names
 
-> Punctuation 
+> ### Punctuation 
  
-> Capitalization 
+> ### Capitalization 
    
-> Abbreviations 
+> ### Abbreviations 
  
-> Numbers  
+> ### Numbers  
 
-> Attribution  
+> ### Attribution  
 
 ## Internal Document Tone
 
@@ -114,10 +114,13 @@ Always use the capitalization and formatting that the company utilizes when poss
 * Always write numbers out when referencing time, unless the time reference is noon or midnight.   
 > Example: It is 9:00 p.m.  
 > Example: The lunch delivery should arrive at noon. 
+
+## Attribution 
+* Any time you utilize information from an outside source rather than from personal knowledge or observation, it must be attributed. Attributions should always be followed by or preceded by a comma.   
+> Example: According to the New York Times, there were 15 people protesting the foreign dignitaries arrival. 
   
 
-
-## Internal Documents
+# Internal Document Tone
 
 
 
