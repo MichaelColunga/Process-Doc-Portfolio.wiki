@@ -27,7 +27,6 @@ For any questions regarding the Writing Style Guidelines for XXX XXXXX XXX, cont
 * Audience Analysis
 * Draft Generation
 * Revise and Organize
-* Edit for
 >>1. Coherence
 >>2. Clarity
 >>3. Economy
@@ -125,15 +124,26 @@ This guide will help any writer at xxx xxxxx xxx draft effective and compelling 
 ## Audience Analysis
 * Determine what information the audience needs.  
 > Do not assume that what you need or want to know about the topic is what the audience needs from the document. With a defined purpose, you can determine the use case for this document, and write to that specific utilization.   
-* Determine the level of knowledge the audience has about the document topic.   
+* Determine the level of knowledge the audience has about the document topic.  
+> If the intention of the document is to provide information about complicated topics to Subject Matter Experts, the document can contain high levels of jargon with little to no description or explanation. If the same document topic is intended to be presented to people with little to no knowledge on the subject, jargon should be replaced with layman's terms, and much more detail will be needed in any descriptions or explanations.  
 * Determine if the audience requires proof and citations, or if you are an implied expert.  
+> Do not assume that every single claim needs proof or citation. You are typically considered to be the expert on the topic you are writing about, especially in the case of internal documents. For certain types of external documents, providing proof or external citations can lend increased authority to your words, while providing further information to the audience if they desire it. Generally, the audience is assumed to believe the claims you are making.
 * Plan the presentation necessary for the defined audience.  
+> If the document is to be presented to Subject Matter Experts, the document can be complicated, high level, and contain little to no explanation of complex terms and ideas. If the document is for people who have never heard of this topic, give detailed explanation, elaborate on complex topics, and keep the jargon to a minimum. Consider writing separate documents, with entirely different intentions, if the document is intended to be used for different audiences with different reasons for reading.   
+
+## Draft Generation   
+* Write quickly, without editing.  
+> It is important that the ideas reach the page without losing the flow that the thoughts you have brings. If you are constantly going back, editing, revising, and reformatting, the document will be non-cohesive.   
+* Write the body first, then the conclusion, then the introduction.  
+> While this may seem strange, you cannot introduce a topic without the topic existing, and you cannot conclude something that has not been written either. Drafting the body of the topic first will allow you to get your ideas on the page in their purest form, and will allow you to wrap up the ideas in the conclusion when they are still fresh. Finally, the topic can be introduced, as you now know the exact information you need to explain and lay the groundworks for introducing.   
+
+## Revise and Organize  
+
 
 * Purpose Analysis
 * Audience Analysis
 * Draft Generation
 * Revise and Organize
-* Edit for
 >>1. Coherence
 >>2. Clarity
 >>3. Economy
