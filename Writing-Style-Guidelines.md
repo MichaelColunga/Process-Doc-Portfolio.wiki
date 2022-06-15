@@ -50,11 +50,71 @@ If there is an outlier situation that is not covered in this style guide, defaul
 
 # Spelling
 
-If the spelling of a word is contested, we will default to the American English spelling. Reference the Merriam-Webster Dictionary for all other contested spellings. 
+* If the spelling of a word is contested, we will default to the American English spelling. Reference the Merriam-Webster Dictionary for all other contested spellings. 
 > American English versus English spelling Example: Color vs Colour
 
 ## Names and Titles
-* On first reference, use a person's full name, and any title that applies. Further references should utilize abbreviated titles and last name only. 
+* On first reference, use a person's full name, and any title that applies. Further references should utilize abbreviated titles and last name only. Always utilize the original or preferred spelling of a person's name. 
+> Example: President Joe Biden -> President Biden  
+> Example: Jon Wang -> Wang  
+> Example: Governor Gavin Newsom -> Gov. Newsom
+
+## Web Words
+* Do not capitalize "website" unless it is beginning a sentence  
+* Do not capitalize or hyphenate "email"  
+* Capitalize "Twitter" but do not capitalize "tweet" when referring to the action of making a Twitter post.   
+
+## Company Names
+Always use the capitalization and formatting that the company utilizes when possible.  
+> Example: Adobe Photoshop not adobe photoshop  
+> Example: eBay not Ebay
+
+
+# Punctuation
+* Utilize the Oxford comma when creating a list. 
+> Example: We have apples, pears, and oranges available for visitors.   
+>> Indicates the presence of three fruits available for visitors  
+   
+> Example: I was inspired to write this book by my uncle, an elephant and a sad clown.   
+>> Indicates that the inspiration for the book was my uncle, who is both an elephant and a sad clown
+
+* Do not use the ampersand (&) unless it is part of a proper name, or when referring to a couple who share the same last name.  
+> Example: AT&T  
+> Example: Mr. & Mrs. Smith
+
+* Do not capitalize the word following a colon (:) unless it is a proper noun, or starts a series of phrases that make up a list.   
+> Example: There are four colors allowed for brand usage: jet black, bright white, steel gray, and midnight blue.   
+> Example: My favorite three presidents are: President Abraham Lincoln, President Barack Obama, and President Theodore Roosevelt.   
+> Example: Here's the plan: We enter the bank. We descend to the safe. We break in.   
+
+* Primary Headers (H1) also referred to as document titles should be capitalized excepting conjunctions and prepositions with less than four letters.   
+> Example: Writing Style Guidelines for Primary Company Utilization 
+
+* Subheads (H2, infrequently H3) should only capitalize the first word excepting proper nouns.   
+> Example: Nutrition top tips from Kaiser Permanente 
+
+## Abbreviations 
+* Common abbreviations (e.g. NASA, ASAP, PIN) can be utilized on the first use in a document. If the abbreviation is uncommon or rare, spell out the entire name on first reference, and abbreviate on subsequent references.  
+> Example: In this document, we will frequently reference the Diagnostic and Statistical Manual of Mental Disorders, 5th Edition (DSM-5). The DSM-5 is the primary reference for diagnosis of all mental disorders. 
+
+## Numbers
+* Write out numbers from zero to nine. Afterwards, utilize the Arabic numeral denotation.   
+> Example: There were 20 plates at the table, but only nine people showed up to eat.   
+
+* When starting a sentence, always spell out the number, even if it conflicts with the common rule.   
+> Example: Fourty-six people is not a large crowd for a concert.   
+
+* Always utilize the Arabic numeral when referencing a person's age. 
+
+* When referencing money, place the dollar sign in front of the Arabic numeral. When writing in non-U.S dollars, write the number followed by the currency used.   
+> The city municipal department budget was $3.5 million.   
+> Parking meters in this area charge 50 cents per hour.   
+> Prime Minister Boris Johnson allocated 40 million euros for foreign aid.   
+
+* Always write numbers out when referencing time, unless the time reference is noon or midnight.   
+> Example: It is 9:00 p.m.  
+> Example: The lunch delivery should arrive at noon. 
+  
 
 
 ## Internal Documents
