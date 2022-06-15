@@ -119,7 +119,7 @@ If there is an outlier situation that is not covered in this style guide, defaul
 The purpose of this guide is to help writers at xxx xxxxx xxx draft effective and compelling documents.
 
 ## Purpose Analysis
-### Identify your purposes for writing the document.  
+### Identify the purpose of the document.  
 > What are the goals of this document? What information are you trying to convey? What is this document doing for the company?   
 ### Determine the audience's purpose for reading the document.  
 > What does the audience gain from reading this document? What information are they trying to obtain?    
