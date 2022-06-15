@@ -22,15 +22,18 @@ For any questions regarding the Writing Style Guidelines for XXX XXXXX XXX, cont
 
 > ### Attribution  
 
-## General Guide for Document Generation
-* Purpose Analysis
-* Audience Analysis
-* Draft Generation
-* Revise, Organize, Edit
->>1. Coherence
->>2. Clarity
->>3. Economy
->>4. Readability
+## General Guide for Document Generation   
+> ### Purpose Analysis   
+
+> ### Audience Analysis   
+
+> ### Draft Generation   
+
+> ### Revise, Organize, Edit
+>> Coherence
+>> Clarity
+>> Economy
+>> Readability
 
 ## Final Notes
 
