@@ -71,4 +71,4 @@ Upon receipt, the web team will stage the document on the specified medium (webs
 The Creative team will conduct a final quality review check, focusing on ensuring the format of the document did not change or corrupt in the conversion to a web based format, and ensuring there was no errors introduced to the document in the transfer (spelling, grammar, special characters, etc). 
  
 ## Publishing
-Document is now ready for publishing in defined medium. 
+Document is now ready for publishing in specified medium. 
