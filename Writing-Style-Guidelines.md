@@ -83,7 +83,7 @@ If there is an outlier situation that is not covered in this style guide, defaul
 > Example: My favorite three presidents are: President Abraham Lincoln, President Barack Obama, and President Theodore Roosevelt.   
 > Example: Here's the plan: We enter the bank. We descend to the safe. We break in.   
 
-### Primary Headers (H1) also referred to as document titles should be capitalized excepting conjunctions and prepositions with less than four letters.   
+### Primary Headers (H1), also known as document titles, will have the first letter of each word capitalized unless the word is a conjunction or preposition with less than four letters.   
 > Example: Writing Style Guidelines for Primary Company Utilization 
 
 ### Subheads (H2, infrequently H3) should only capitalize the first word excepting proper nouns.   
