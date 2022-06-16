@@ -136,7 +136,7 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 
 ## Draft Generation   
 ### Write quickly, without editing.  
-> It is important that the ideas reach the page without losing the flow that the thoughts you have brings. If you are constantly going back, editing, revising, and reformatting, the document will be non-cohesive.   
+> If you are constantly going back, editing, revising, and reformatting, the document will not flow properly.    
 ### Write the body first, then the conclusion, then the introduction.  
 > While this may seem strange, you cannot introduce a topic without the topic previously existing, and you cannot conclude something that has not been written either. Drafting the body of the topic first will allow you to get your ideas on the page in their purest form, and will allow you to wrap up the ideas in the conclusion when they are still fresh. Finally, write your introduction, as you now know the direction you need to guide the audience in.   
 
@@ -163,7 +163,7 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 
 >> Make verbs active, simplify tense, and do not use subjunctive mood.   
 >>> Make sure you are utilizing the active voice, meaning that the verb is acting on the subject, not the subject being acted upon by the verb.  
->>> When writing, try to use the present tense, or past tense when it applies, at all times. Usage of the future tense can lead to confusion about the urgency, the intensity, and can convey a completely different interpretation of the sentences than intended.   
+>>> When writing, try to use the present tense, or past tense when it applies, at all times. Usage of the future tense can lead to confusion about the urgency of the sentence, and can convey a completely different interpretation than intended.   
 >>> The subjunctive mood includes words such as: would, should, and could. These words introduce ambiguity as they can be interpreted in many different ways. When you use should, one person might interpret it as "this can be done at some point" while another might interpret it as "this must be done immediately". Being more specific can remove the ability to unintentionally misinterpret the writer's intention.   
 
 >> Replace ambiguous pronouns, and remove gender bias.   
@@ -185,17 +185,17 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 >> Cut implied phrases and vague modifiers   
 >>> "As you may be aware", "As you may know", and other similar phrases do not actually convey a meaning. They are left for the interpretation of the audience, and often will be interpreted in the worst possible way, regardless of your intentions. Avoid using them whenever possible.   
 
-### Readability   
-> Complexity can be valuable in certain contexts. Even when presenting to high level experts and authorities on the topic, making the document easier to read is beneficial.   
+### Improve Readability   
+> Even when presenting to high level experts and authorities on the topic, making the document easier to interpret can be beneficial.   
 
 >> Remove run on sentences   
->>> Sentences that wind and ramble are often difficult to read and understand. Breaking them into multiple sentences, or cutting unnecessary words that increase the length will make them easier to interpret.   
+>>> Sentences that wind and ramble are often difficult to read and understand. Breaking them into multiple sentences, or cutting unnecessary words that increase sentence length will make them easier to interpret.   
 
 >> Remove unnecessarily complex words   
->>> While jargon has its place in high-level documentation, utilizing words purely to increase the syllable count and grant a false sense of gravitas to your words is not beneficial for the majority of documents. A simpler word with the same meaning is often more valuable.   
+>>> While jargon has its place in high-level documentation, utilizing complex words and phrasing is not always beneficial to every document.  A simpler word with the same meaning is often more valuable.   
 
 >> Verify readability score with the Flesch scale   
->>> Copying your document into a readability calculator can easily inform you if there is an issue. Aim for a score of 60 or higher for general population and widely used documents. When writing specifically to Subject Matter Experts or highly educated audiences, scores of 40 and below are acceptable, though not necessarily better.   
+>>> Copying your document into a readability calculator can easily inform you if there is an issue with readability. Aim for a score of 60 or higher for general population and widely used documents. When writing specifically to Subject Matter Experts or highly educated audiences, scores of 40 and below are acceptable, though not necessarily better.   
 
 # Final Notes
 
