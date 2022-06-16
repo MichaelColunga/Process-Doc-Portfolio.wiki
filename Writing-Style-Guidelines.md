@@ -138,14 +138,14 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 ### Write quickly, without editing.  
 > It is important that the ideas reach the page without losing the flow that the thoughts you have brings. If you are constantly going back, editing, revising, and reformatting, the document will be non-cohesive.   
 ### Write the body first, then the conclusion, then the introduction.  
-> While this may seem strange, you cannot introduce a topic without the topic previously existing, and you cannot conclude something that has not been written either. Drafting the body of the topic first will allow you to get your ideas on the page in their purest form, and will allow you to wrap up the ideas in the conclusion when they are still fresh. Finally, the topic can be introduced, as you now know the exact information you need to explain and lay the groundworks for introducing.   
+> While this may seem strange, you cannot introduce a topic without the topic previously existing, and you cannot conclude something that has not been written either. Drafting the body of the topic first will allow you to get your ideas on the page in their purest form, and will allow you to wrap up the ideas in the conclusion when they are still fresh. Finally, write your introduction, as you now know the direction you need to guide the audience in.   
 
 ## Revise, Organize, Edit  
 ### Coherence  
 > It is important that your document has an internal coherence to the way it presents itself. A few simple ways to ensure this is achieved are:  
   
 >> Repeating key words.   
->>> Repeating key words can reinforce the major points of importance in any writing. Even though repetition is commonly frowned upon, it is incredibly important that you keep the main point of your clear and present. Bringing key words into your important points consistently can bring clarity to transitions in text as well.   
+>>> Repeating key words can reinforce points of importance in any writing. Even though repetition is commonly frowned upon, it is incredibly important that you keep the main point of your document clear and present. Reusing key words in your important points consistently can bring clarity to transitions in text as well.   
    
 >> Begin each paragraph with your point.   
 >>> If you do not get to the point of your text quickly, it will be hard to identify. Submerging the main point of the writing in the middle or at the end of the document can lead to confusion in interpretation.   
@@ -162,7 +162,7 @@ The purpose of this guide is to help writers at xxx xxxxx xxx draft effective an
 >>> Your words should have clear meaning, without room for vague or possibly incorrect interpretations. Make sure that each word used specifies exactly what was intended. Actual measurements of time, specific action words, detailed adjectives are all examples of ways to keep your writing concrete in interpretation and specific in its scope.   
 
 >> Make verbs active, simplify tense, and do not use subjunctive mood.   
->>> Make sure you are utilizing the active voice, meaning that the verb is acting on the subject, not the subject being acted upon by the verb. Example: Taylor Swift posed on the red carpet vs Taylor Swift was seen posing on the red carpet.   
+>>> Make sure you are utilizing the active voice, meaning that the verb is acting on the subject, not the subject being acted upon by the verb.  
 >>> When writing, try to use the present tense, or past tense when it applies, at all times. Usage of the future tense can lead to confusion about the urgency, the intensity, and can convey a completely different interpretation of the sentences than intended.   
 >>> The subjunctive mood includes words such as: would, should, and could. These words introduce ambiguity as they can be interpreted in many different ways. When you use should, one person might interpret it as "this can be done at some point" while another might interpret it as "this must be done immediately". Being more specific can remove the ability to unintentionally misinterpret the writer's intention.   
 
