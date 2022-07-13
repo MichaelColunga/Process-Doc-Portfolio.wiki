@@ -1,6 +1,6 @@
 # Contractor Request Process and Requirements   
 
-This document's purpose is to explain the process and requirements to request the assistance of an outside contractor for various projects. 
+This document's purpose is to explain the process and requirements to request the assistance of an outside contractor for projects. 
 
 ## Definitions  
 
@@ -18,11 +18,11 @@ This document's purpose is to explain the process and requirements to request th
 ### Overview Section  
 
 > Provide a small summary of the task to be completed by the contractor:  
-> > * Create a membership card for clients, to expedite their sign ins and identification within our system
+> > * Create a membership card for clients, to be used to expedite their sign ins and identification within our system
 
 ### Objectives Section  
 
-> List the tasks need to be completed:  
+> List the tasks that need to be completed:  
 > > * Vector mockups of ID card designs 
 > > * Three distinct designs will be needed for the silver, gold, and platinum tiers 
 > > * It should be in a format that is able to be edited quickly to allow for usage across a multitude of clients
