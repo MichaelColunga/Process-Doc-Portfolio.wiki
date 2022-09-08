@@ -2,7 +2,7 @@
 
 ## Purpose   
 
-> Notify leadership of potential video concepts and purposes  
+> Notify leadership of video concept and purpose  
 ***
 
 ## How to Complete the Form
@@ -15,7 +15,7 @@
 ### Objectives Section  
 
 > Define what this video accomplishes:  
-> > EX) Create's evergreen content for LP training    
+> > EX) Creates evergreen content for LP training    
 > > EX) Engage LP agents through highlight videos, making them more likely to pursue further education  
 > > EX) Increases the company's backlog of educational content for anyone to access 
 
